@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Aider AI tool files
+.aider*
+
+# Environment variables (secrets & API keys — never commit!)
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# UV lock & python version (optional — keep if you want reproducibility)
+# uv.lock
+# .python-version
+
+# IDEs
+.vscode/
+.idea/
